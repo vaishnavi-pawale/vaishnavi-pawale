@@ -7,7 +7,7 @@
 
 ---
 
-## 💫 About Me
+## 📌 The Person Behind the Code
 
 ```java
 public class Vaishnavi extends Developer {
@@ -89,8 +89,6 @@ public class Vaishnavi extends Developer {
 ---
 
 <div align="center">
-
-[![Visit Count](https://visitcount.itsvg.in/api?id=vaishnavi-pawale&label=Profile%20Views&icon=5&color=6&pretty=true)](https://visitcount.itsvg.in)
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer"/>
 
